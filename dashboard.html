@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon" aria-hidden="true">
+                <span class="cap-top"></span><span class="cap-left"></span><span class="cap-right"></span>
+                <span class="cap-bottom"></span>
+            </div>
+            <div>
+                <h1>Daily Plan</h1>
+                <p>Plan • Focus • Achieve</p>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <button class="nav-link active" type="button"><span class="nav-icon">⌂</span><span>Dashboard</span></button>
+            <button class="nav-link" type="button"><span class="nav-icon">▦</span><span>My Plan</span></button>
+            <button class="nav-link" type="button"><span class="nav-icon">▣</span><span>Calendar</span></button>
+            <button class="nav-link" type="button"><span class="nav-icon">▥</span><span>Statistics</span></button>
+            <button class="nav-link" type="button"><span class="nav-icon">⚙</span><span>Settings</span></button>
+            <button class="nav-link" type="button"><span class="nav-icon">♟</span><span>Profile</span></button>
+            <button class="nav-link" type="button"><span class="nav-icon">⏏</span><span>Logout</span></button>
+        </nav>
+
+        <div class="sidebar-illustration" aria-hidden="true">
+            <div class="student-halo"></div>
+            <div class="person">👩🏾‍💻</div>
+            <div class="quote">
+                <em>“Dream Big,<br>Plan Well, Achieve More.”</em>
+                <span>♥</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <label class="search">
+                <span>⌕</span>
+                <input type="search" placeholder="Search your plan..." aria-label="Search your plan">
+            </label>
+            <div class="top-actions">
+                <button class="bell" type="button" aria-label="Notifications">♟<span>2</span></button>
+                <button class="account" type="button">
+                    <span class="account-avatar">ML</span>
+                    <span>Meskerem Lemma</span>
+                    <small>⌄</small>
+                </button>
+            </div>
+        </header>
+
+        <section class="dashboard">
+            <div class="welcome-row">
+                <div class="welcome">
+                    <div class="welcome-avatar"><span>ML</span></div>
+                    <div>
+                        <h2>Hello, Meskerem! <span>👋</span></h2>
+                        <p>Here’s your daily plan for today</p>
+                    </div>
+                </div>
+                <div class="date-card">
+                    <span class="date-icon">▦</span>
+                    <div>
+                        <strong>Monday, Dec 1, 2026</strong>
+                        <small>Good morning! Have a productive day!</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stat-grid">
+                <article class="stat-card purple">
+                    <span class="stat-icon">✓▦</span>
+                    <div><strong>5</strong><small>Total Tasks</small></div>
+                </article>
+                <article class="stat-card teal">
+                    <span class="stat-icon">✓</span>
+                    <div><strong>2</strong><small>Completed</small></div>
+                </article>
+                <article class="stat-card orange">
+                    <span class="stat-icon">◷</span>
+                    <div><strong>3h 30m</strong><small>Planned Time</small></div>
+                </article>
+                <article class="stat-card blue">
+                    <span class="stat-icon bars">▥</span>
+                    <div><strong>67%</strong><small>Progress</small></div>
+                    <svg class="spark" viewBox="0 0 80 44" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#70b8ff" stop-opacity=".25" />
+                                <stop offset="1" stop-color="#70b8ff" stop-opacity="0" />
+                            </linearGradient>
+                        </defs>
+                        <path class="spark-area" d="M1 39L12 31L23 35L34 24L45 20L56 25L67 12L79 8V44H1Z" />
+                        <path class="spark-line" d="M1 39L12 31L23 35L34 24L45 20L56 25L67 12L79 8" />
+                    </svg>
+                </article>
+            </div>
+
+            <div class="middle-grid">
+                <section class="panel today-panel">
+                    <div class="panel-header">
+                        <h3><span>▦</span> Today’s Plan</h3>
+                        <button type="button">View All <b>→</b></button>
+                    </div>
+                    <div class="task-list">
+                        <article class="task done">
+                            <span class="status-ring">✓</span>
+                            <div><strong>Study Web Development (HTML &amp; CSS)</strong><small>1 hour • 9:00 AM – 10:00
+                                    AM</small></div>
+                            <em>Completed</em>
+                        </article>
+                        <article class="task done">
+                            <span class="status-ring">✓</span>
+                            <div><strong>Finish Calculator Project</strong><small>1 hour • 10:30 AM – 11:30 AM</small>
+                            </div>
+                            <em>Completed</em>
+                        </article>
+                        <article class="task">
+                            <span class="status-ring empty"></span>
+                            <div><strong>Learn Git &amp; GitHub</strong><small>1 hour • 1:00 PM – 2:00 PM</small></div>
+                            <em class="progress-tag">In Progress</em>
+                        </article>
+                        <article class="task">
+                            <span class="status-ring empty"></span>
+                            <div><strong>Do C# Practice Problems</strong><small>1 hour • 3:00 PM – 4:00 PM</small></div>
+                            <em>Pending</em>
+                        </article>
+                        <article class="task">
+                            <span class="status-ring empty"></span>
+                            <div><strong>Relax &amp; Read a Book</strong><small>30 min • 8:00 PM – 8:30 PM</small></div>
+                            <em>Pending</em>
+                        </article>
+                    </div>
+                </section>
+
+                <aside class="panel calendar-panel">
+                    <div class="panel-header calendar-title">
+                        <h3><span>▦</span> Calendar</h3>
+                        <div><button type="button">‹</button><button type="button">›</button></div>
+                    </div>
+                    <strong class="month">December 2026</strong>
+                    <div class="calendar">
+                        <div class="weekdays">
+                            <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                        </div>
+                        <div class="days" id="calendarDays"></div>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="bottom-grid">
+                <section class="motivation">
+                    <div class="motivation-copy">
+                        <span class="trophy">🏆</span>
+                        <div>
+                            <h3>You’re doing great!</h3>
+                            <p>Keep going, you’re on the right track.</p>
+                        </div>
+                    </div>
+                    <button type="button">Stay Focused <b>→</b></button>
+                    <div class="mountains" aria-hidden="true"><span></span><span></span><span></span><i>⚑</i></div>
+                </section>
+
+                <section class="panel actions-panel">
+                    <h3><span>ϟ</span> Quick Actions</h3>
+                    <div class="action-grid">
+                        <button type="button" id="addTask"><i>＋</i><span>Add Task</span></button>
+                        <button type="button"><i>▦</i><span>View Calendar</span></button>
+                        <button type="button"><i>▥</i><span>Check Stats</span></button>
+                    </div>
+                </section>
+
+                <section class="panel overview-panel">
+                    <h3><span>▥</span> Progress Overview</h3>
+                    <div class="overview-body">
+                        <div class="progress-ring">
+                            <div><strong>67%</strong></div>
+                        </div>
+                        <div class="legend">
+                            <p><i class="teal-dot"></i>Completed <b>2</b></p>
+                            <p><i class="blue-dot"></i>Pending <b>3</b></p>
+                            <p><i class="gray-dot"></i>Total <b>5</b></p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="taskModal" hidden>
+        <form>
+            <h2>Add a task</h2>
+            <input id="taskName" type="text" placeholder="Task name" required>
+            <button type="submit">Add Task</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
